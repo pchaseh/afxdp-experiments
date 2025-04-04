@@ -1,0 +1,17 @@
+[package]
+name = "afxdp-experiments-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+afxdp-experiments-common = { path = "../afxdp-experiments-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "afxdp-experiments"
+path = "src/main.rs"
